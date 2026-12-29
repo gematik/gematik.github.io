@@ -244,10 +244,10 @@
           <span>This service is responsible for receiving and processing pathogen and disease notifications. It offers a FHIR compliant REST interface for this purpose exposed to the outside of demis. The logic of the individual processing steps is usually not implemented by this service itself, but is provided by other special services that are requested.</span>
         </div>
         <div class="teaser-text my-4">
-          <a class="text-decoration-none" href="https://github.com/gematik/DEMIS-destination-lookup-service">
-            <h5 class="teaser-heading">DEMIS-destination-lookup-service</h5>
+          <a class="text-decoration-none" href="https://github.com/gematik/DEMIS-portal-igs">
+            <h5 class="teaser-heading">DEMIS-portal-igs</h5>
           </a>
-          <span>The Destination Lookup Services allow the DEMIS Users to send Subsequent Notifications</span>
+          <span>The web-based microfrontend Portal-IGS is part of the DEMIS Notification-Portal Microfrontends. It enables sequencing laboratories to interact with the IGS-Service via a dedicated gateway in a structured and guided manor.</span>
         </div>
         <div class="teaser-text my-4">
           <a class="text-decoration-none" href="https://github.com/gematik/DEMIS-secure-message-gateway">
@@ -256,16 +256,16 @@
           <span>Gateway for transferring messages to the secure queue of the message broker</span>
         </div>
         <div class="teaser-text my-4">
-          <a class="text-decoration-none" href="https://github.com/gematik/DEMIS-portal-igs">
-            <h5 class="teaser-heading">DEMIS-portal-igs</h5>
-          </a>
-          <span>The web-based microfrontend Portal-IGS is part of the DEMIS Notification-Portal Microfrontends. It enables sequencing laboratories to interact with the IGS-Service via a dedicated gateway in a structured and guided manor.</span>
-        </div>
-        <div class="teaser-text my-4">
           <a class="text-decoration-none" href="https://github.com/gematik/DEMIS-portal-shell">
             <h5 class="teaser-heading">DEMIS-portal-shell</h5>
           </a>
           <span>The shell is the main structue that allows for all micro applications of DEMIS Notification-Portal Microfrontends to be rendered.  It has the initial Config for SPA-Framework and an import Map mapping all micro application to their relative URL served Paths. It has the main functionality to show static pages (impressum, about Demis).</span>
+        </div>
+        <div class="teaser-text my-4">
+          <a class="text-decoration-none" href="https://github.com/gematik/DEMIS-destination-lookup-service">
+            <h5 class="teaser-heading">DEMIS-destination-lookup-service</h5>
+          </a>
+          <span>The Destination Lookup Services allow the DEMIS Users to send Subsequent Notifications</span>
         </div>
         <div class="teaser-text my-4">
           <a class="text-decoration-none" href="https://github.com/gematik/DEMIS-notification-routing-service">
@@ -328,12 +328,6 @@
           <span>Service for the creation of pseudonyms in the context of surveillance programs</span>
         </div>
         <div class="teaser-text my-4">
-          <a class="text-decoration-none" href="https://github.com/gematik/DEMIS-certificate-update-service">
-            <h5 class="teaser-heading">DEMIS-certificate-update-service</h5>
-          </a>
-          <span>This micro service downloads all public certificates of health offices registered in the DEMIS-Keycloak from a specific certificate authorities&#39; endpoint. These certificates are then stored in a specific Key-Value-Database (in this case Redis). There is just a single certificate authority (CA) known to the service.</span>
-        </div>
-        <div class="teaser-text my-4">
           <a class="text-decoration-none" href="https://github.com/gematik/DEMIS-keycloak-user-purger">
             <h5 class="teaser-heading">DEMIS-keycloak-user-purger</h5>
           </a>
@@ -350,6 +344,12 @@
             <h5 class="teaser-heading">DEMIS-portal-disease</h5>
           </a>
           <span>The web-based microfrontend Portal-Disease is part of the DEMIS Notification-Portal Microfrontends. It allows staff to report diseases according to the law.: § 6 IfSG Meldepflichtige Krankheiten.</span>
+        </div>
+        <div class="teaser-text my-4">
+          <a class="text-decoration-none" href="https://github.com/gematik/DEMIS-certificate-update-service">
+            <h5 class="teaser-heading">DEMIS-certificate-update-service</h5>
+          </a>
+          <span>This micro service downloads all public certificates of health offices registered in the DEMIS-Keycloak from a specific certificate authorities&#39; endpoint. These certificates are then stored in a specific Key-Value-Database (in this case Redis). There is just a single certificate authority (CA) known to the service.</span>
         </div>
         <div class="teaser-text my-4">
           <a class="text-decoration-none" href="https://github.com/gematik/DEMIS-fhir-storage-service">
